@@ -12,7 +12,7 @@ How to Run the Project
 
 Clone the repository and switch to the dev branch:
 
-git clone <git@github.com:MohMost87/ai-programming-foundations-project.git>
+git clone git@github.com:MohMost87/ai-programming-foundations-project.git
 cd ai-programming-foundations-project
 git checkout dev
 
@@ -20,9 +20,9 @@ git checkout dev
 Create and activate a virtual environment (recommended):
 
 python -m venv .venv
-# Windows PowerShell:
+## Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
-# macOS / Linux:
+## macOS / Linux:
 source .venv/bin/activate
 
 
